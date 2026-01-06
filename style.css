@@ -1,0 +1,219 @@
+/* Standard body reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body base styling */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+               Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+
+  color: #222;
+  background-color: #ffffff;
+
+  height: 100vh;
+  width: 100%;
+
+  overflow-x: hidden;
+
+}
+
+.mainbody{
+    min-height: 100vh;
+    width: 100%;
+    background-color: #222;
+    display: flex;
+    flex-direction: column;
+}
+
+.navigation{
+    height: 8vh;
+    width: 100%;
+    background-color: rgb(236, 119, 41);
+    border-bottom: 2px solid rgb(194, 26, 26);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.navigation ul{
+    list-style: none;       
+    display: flex;          
+    gap: 30px;               
+    padding: 0;
+    margin: 0;
+}
+
+.navigation li{
+    border-radius: 5px;
+    padding: 8px;
+}
+
+.navigation li:hover{
+    background-color: rgb(75, 41, 0);
+    transition: 0.5s;
+}
+
+.navigation li a {
+    text-decoration: none;
+    color: aliceblue;
+    font-weight: 600;
+}
+
+.title{
+    height: 17vh;
+    width: 100%;
+    background-color: rgb(75, 41, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.title p{
+    font-size: 60px;
+    font-weight: 800;
+    color: aliceblue;
+}
+
+.body{
+    flex: 1;
+    padding: 20px 0;
+    background-color: rgb(236, 236, 236);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    border-bottom: 2px solid rgb(194, 26, 26);
+}
+
+.main_content{
+    margin-top: 20px;
+    padding: 20px;
+    width: 70%;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.content_body{
+    padding: 20px;
+    width: 80%;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.dummy{
+    height: 15vh;
+    width: 500px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.dummy p {
+    font-size: 40px;
+    font-weight: 800;
+    
+}
+
+.profile{
+    width: 60%;
+    background: linear-gradient(
+    to bottom,
+    #ffffff 0%,
+    #f6f6f6 50%,
+    #eeeeee 100%
+);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    box-shadow:
+  inset 0 1px 0 rgba(255, 255, 255, 0.9),
+  0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.prof_img{
+    height: 200px;
+    width: 200px;
+    background-color: #911111;
+    border-radius: 50%;
+    margin: 20px;
+}
+
+.prof_img:hover{
+    scale: 0.95;
+    box-shadow:
+  inset 0 1px 0 rgba(255, 255, 255, 0.9),
+  0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: 0.8s;
+}
+
+.card:hover{
+    scale: 0.95;
+    transition: 0.8s;
+}
+
+.prof_img img{
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+}
+
+button{
+    background-color: rgb(75, 41, 0);
+    margin: 5px;
+    width: 100px;
+    padding: 10px;
+    font-size: 15px;
+    box-shadow:
+  inset 0 1px 0 rgba(255, 255, 255, 0.9),
+  0 2px 6px rgba(0, 0, 0, 0.08);
+  border: none;
+  cursor: pointer;
+  color: #ffffff;
+}
+
+button:hover{
+    background-color: rgb(236, 119, 41);;;
+    color: #ffffff;
+    scale: 1.1;
+    transition: 0.5s;
+}
+
+footer{
+    text-align: center;
+    background-color: #222;
+    padding: 20px;
+}
+
+footer p{
+    color: #ffffff;
+}
+
+.mission{
+    color: rgb(236, 119, 41);;
+    font-weight: 700;
+}
+
+.creator{
+    color: rgb(236, 119, 41);;
+}
+
+.student{
+    color: rgb(236, 119, 41);;
+}
